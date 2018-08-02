@@ -2,6 +2,8 @@ Welcome to the https://github.com/Cristie/LiveSDK[LiveSDK] Wiki.
 
 http://gallery.live.com/LiveItemDetail.aspx?li=8c932787-caf0-41f5-b02a-f110a9053ae6[Sign In | Windows Live Gallery]
 
+https://support.microsoft.com/en-us/help/13787/gadgets-have-been-discontinued[Microsoft Support]
+
 https://elusivegoddess.com/[RSS Feed for XBOX LIVE]
 
 Microsoft Partner ID 1649563: June 6, 2006 - September 30, 2017.
